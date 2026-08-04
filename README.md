@@ -6,8 +6,8 @@ Private source lives in other repositories. This repo should stay **README-only*
 
 ## Current packages
 
-| Release tag | Asset | Consumed by |
-|-------------|-------|-------------|
-| `next-swc-android-arm64-16.2.12` | `powercode-next-swc-android-arm64-16.2.12.zip` | PowerCode Termux `TermuxNodeCompatInstaller` (Turbopack native binding) |
+| Release tag                      | Asset                                          | Consumed by                                 |
+| -------------------------------- | ---------------------------------------------- | ------------------------------------------- |
+| `next-swc-android-arm64-16.2.12` | `powercode-next-swc-android-arm64-16.2.12.zip` | PowerCode Termux (Turbopack native binding) |
 
 Built by CI in the private IDE repo; published here as a zip Release asset only.
